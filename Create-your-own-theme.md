@@ -1,10 +1,10 @@
 ## Start from Canadensys theme
 
-The first step is to start from the Canadensys theme by cloning it:
+The first step is to start from the this theme by cloning it:
 ```bash
-git clone git@github.com:Canadensys/canadensys-web-theme.git
+git clone git@github.com:WingLongitude/web-theme.git
 ```
-Then, you should rename the folder `canadensys-web-theme` to reflect your organization/project.
+Then, you should rename the folder `web-theme` to reflect your organization/project.
 
 ## Modify the build.xml file
 
