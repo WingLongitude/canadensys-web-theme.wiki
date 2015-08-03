@@ -1,4 +1,4 @@
-The `canadensys-web-theme` allows you to create your [own theme](wiki/Create-your-own-theme) to apply on selected Canadensys projects.
+The `web-theme` allows you to create your [own theme](wiki/Create-your-own-theme) to apply on selected WingLongitude projects.
 
 Some Freemarker variables are exposed to the theme template to perform various operations.
 
