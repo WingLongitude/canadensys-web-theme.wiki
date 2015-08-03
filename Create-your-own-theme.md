@@ -1,4 +1,4 @@
-## Start from Canadensys theme
+## Start from web-theme theme
 
 The first step is to start from the this theme by cloning it:
 ```bash
